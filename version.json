@@ -1,7 +1,7 @@
 {
-  "version": "v4.5.29",
+  "version": "v4.5.30",
   "download_url": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Mac.zip",
   "download_url_win": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Win.zip",
-  "changelog": "Tektron v4.5.29:\n- Tự động ngân sách: bộ luật mới — tăng ×2 tới $200 rồi +20% (21h–11h giờ VN); không ra đơn thì về $50 / tắt trong ngày cho mọi camp; cắt lỗ bằng tiền; LỖ xét thống kê 14 ngày.\n- Sửa: tự bật lại camp hệ tắt không bị tắt lại; đơn huỷ / pixel trượt không làm luật xử sai.",
+  "changelog": "Tektron v4.5.30:\n- Clone: trang Clone làm theo từng bước, thanh tiến độ chạy đều; chọn tiếng Pháp ra store song ngữ (EN + FR, giá EUR); nút Đổi màu chạy được trên theme Tektron.\n- Clone y nguyên: giống đối thủ hơn (font, slider, khối mua, hiệu ứng), không mang pixel / mã theo dõi của đối thủ sang.\n- Blog: tab Kế hoạch SEO, lên lịch đăng 3 bài/ngày, blog tự động mỗi ngày; ảnh blog qua Tektron Labs kèm ảnh SP thật.\n- Review Judge.me: AI viết review qua API (không cần Chrome), đẩy song song nhanh hơn, hết lỗi ~22% review bị từ chối.\n- Tìm SP: Windows dùng Obscura; sửa lỗi 'database is locked' và AI duyệt hàng cấm bị kẹt.\n- Gỡ trang Xưởng Flow AI; sửa nhiều lỗi từ báo lỗi tự động.",
   "phien_ban_toi_thieu": "v4.5.21"
 }
