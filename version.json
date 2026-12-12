@@ -1,7 +1,7 @@
 {
-  "version": "v4.5.30",
+  "version": "v4.5.31",
   "download_url": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Mac.zip",
   "download_url_win": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Win.zip",
-  "changelog": "Tektron v4.5.30:\n- Clone: trang Clone làm theo từng bước, thanh tiến độ chạy đều; chọn tiếng Pháp ra store song ngữ (EN + FR, giá EUR); nút Đổi màu chạy được trên theme Tektron.\n- Clone y nguyên: giống đối thủ hơn (font, slider, khối mua, hiệu ứng), không mang pixel / mã theo dõi của đối thủ sang.\n- Blog: tab Kế hoạch SEO, lên lịch đăng 3 bài/ngày, blog tự động mỗi ngày; ảnh blog qua Tektron Labs kèm ảnh SP thật.\n- Review Judge.me: AI viết review qua API (không cần Chrome), đẩy song song nhanh hơn, hết lỗi ~22% review bị từ chối.\n- Tìm SP: Windows dùng Obscura; sửa lỗi 'database is locked' và AI duyệt hàng cấm bị kẹt.\n- Gỡ trang Xưởng Flow AI; sửa nhiều lỗi từ báo lỗi tự động.",
+  "changelog": "Tektron v4.5.31:\n- Giao diện mới: hiệu ứng chuyển động khắp app, nút / ô nhập / bảng gọn và rõ hơn, bỏ bớt emoji, font mới.\n- Trang Tạo Blog Tự Động mở cho mọi người (theo quyền tài khoản): bật Tự động là app tự lập bài theo SP bán chạy, viết, vẽ ảnh và hẹn giờ đăng. Ảnh vẽ bằng Gemini của máy bạn (☰ Menu Thành Phần → Đăng Nhập Bot, tab Gemini); bài chưa có ảnh được giữ ẩn, không tự lên.\n- Đăng bài tự động: công tắc Tự động mỗi ngày theo store, giao diện gọn hơn; Pinterest chạy được khi tài khoản để tiếng Việt; Reel Facebook kẹt thì tự đăng lại.\n- Xưởng Media: bước Nguồn gọn một khung.\n- Sửa: Gemini web không mở được hộp chọn file (Caption / AdText, Ảnh Hero); mẫu Contact cũ có số điện thoại giả.",
   "phien_ban_toi_thieu": "v4.5.21"
 }
