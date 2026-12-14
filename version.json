@@ -1,7 +1,7 @@
 {
-  "version": "v4.5.31",
+  "version": "v4.5.32",
   "download_url": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Mac.zip",
   "download_url_win": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Win.zip",
-  "changelog": "Tektron v4.5.31:\n- Giao diện mới: hiệu ứng chuyển động khắp app, nút / ô nhập / bảng gọn và rõ hơn, bỏ bớt emoji, font mới.\n- Trang Tạo Blog Tự Động mở cho mọi người (theo quyền tài khoản): bật Tự động là app tự lập bài theo SP bán chạy, viết, vẽ ảnh và hẹn giờ đăng. Ảnh vẽ bằng Gemini của máy bạn (☰ Menu Thành Phần → Đăng Nhập Bot, tab Gemini); bài chưa có ảnh được giữ ẩn, không tự lên.\n- Đăng bài tự động: công tắc Tự động mỗi ngày theo store, giao diện gọn hơn; Pinterest chạy được khi tài khoản để tiếng Việt; Reel Facebook kẹt thì tự đăng lại.\n- Xưởng Media: bước Nguồn gọn một khung.\n- Sửa: Gemini web không mở được hộp chọn file (Caption / AdText, Ảnh Hero); mẫu Contact cũ có số điện thoại giả.",
+  "changelog": "Tektron v4.5.32:\n- Mở app gọn hơn: không còn bật hộp báo \"Thiếu cấu hình Meta\" và \"Thiếu quyền Shopify\". Quyền Shopify còn thiếu xem ở ☰ Menu Thành Phần.\n- Trang bớt dòng thông báo nhảy ra, mọi tin gom về Nhật ký. Bảng bo góc tròn.\n- Lên ads: ô Media trên Mac không còn bị mất chữ, bấm vào là chọn Cả 2 / Ảnh / Video.\n- Clone: ô \"CẦN BỔ SUNG\" chỉ hiện sau khi bấm Tiếp ở Bước 1.\n- Sửa: Gemini web viết AdText bị \"Timeout\" ở mọi video/ảnh.",
   "phien_ban_toi_thieu": "v4.5.21"
 }
