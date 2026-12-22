@@ -1,7 +1,7 @@
 {
-  "version": "v4.5.32",
+  "version": "v4.5.33",
   "download_url": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Mac.zip",
   "download_url_win": "https://github.com/trunghiepmkt/tektron-update/releases/latest/download/TektronSystem-Win.zip",
-  "changelog": "Tektron v4.5.32:\n- Mở app gọn hơn: không còn bật hộp báo \"Thiếu cấu hình Meta\" và \"Thiếu quyền Shopify\". Quyền Shopify còn thiếu xem ở ☰ Menu Thành Phần.\n- Trang bớt dòng thông báo nhảy ra, mọi tin gom về Nhật ký. Bảng bo góc tròn.\n- Lên ads: ô Media trên Mac không còn bị mất chữ, bấm vào là chọn Cả 2 / Ảnh / Video.\n- Clone: ô \"CẦN BỔ SUNG\" chỉ hiện sau khi bấm Tiếp ở Bước 1.\n- Sửa: Gemini web viết AdText bị \"Timeout\" ở mọi video/ảnh.",
+  "changelog": "Tektron v4.5.33:\n- Đăng bài và Blog tự động chạy cho mọi store đã bật công tắc, không cần đang chọn store đó. Có dòng tình hình (lượt gần nhất, còn đủ mấy ngày) và tin Telegram khi sắp hết bài.\n- Tự mở TEKTRON (thu nhỏ) khi bật máy: bật ở Cấu Hình System, để việc tự động chạy mỗi ngày.\n- Kết nối AI: Claude, Cursor… điều khiển được TEKTRON (Cấu Hình System → Kết nối AI).\n- Clone y nguyên vào store có sẵn: ghép trang sản phẩm vào theme đang chạy, giữ trang chủ, menu, màu, logo.\n- Theme Tektron: chỉnh màu riêng cho từng section; chọn gói Pumper ra đúng số lượng trong giỏ.\n- Ảnh ads: chọn tỉ lệ khung (1:1, 4:5, 9:16…), tạo nhiều tỉ lệ một lượt.\n- Nhật ký không còn báo lỗi giả khi app đang tự gửi lại (Shopify ngắt kết nối…).\n- Sửa: Gemini web treo khi chọn model.",
   "phien_ban_toi_thieu": "v4.5.21"
 }
